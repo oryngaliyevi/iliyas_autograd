@@ -1,4 +1,4 @@
-# iliyas_micrograd
+# iliyas_autograd
 
 A tiny scalar-valued autograd engine with backpropagation, plus a small neural network library on top of it — written from scratch in pure Python, with no dependencies.
 
